@@ -1,0 +1,27 @@
+
+.matrix-input {
+    background-color: rgb(103, 204, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 5px;
+    font-size: 16px;
+    outline: none;
+    width: 140px;
+}
+
+.btn {
+    background-color: rgb(176, 91, 255);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #6a2cb5;
+}
