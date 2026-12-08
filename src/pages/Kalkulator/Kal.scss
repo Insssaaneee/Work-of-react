@@ -1,0 +1,50 @@
+.kal {
+    width: 280px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 40px auto;
+    padding: 15px;
+    background: #23232c;
+    color: white;
+    border-radius: 12px;
+}
+
+.kal label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.kal input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 5px;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.kal-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 6px;
+}
+
+.kal-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+}
+
+.kal button {
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background: #7154d7;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.kal-result {
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
