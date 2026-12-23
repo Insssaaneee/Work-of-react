@@ -10,6 +10,7 @@ import Mat2 from '@/pages/Mat2/Mat2';
 import Mat3 from '@/pages/Mat3/Mat3';
 import Mat4 from '@/pages/Mat4/Mat4';
 import Calculator from '@/pages/Kalkulator/Kal';
+import BikiKor from '@/pages/BikiKor/BikiKor';
 
 
 const AppRouter = () => {
@@ -24,6 +25,7 @@ const AppRouter = () => {
             <Route path="mat3" element={<Mat3 />} />
             <Route path="mat4" element={<Mat4 />} />
             <Route path="kalkulator" element={<Calculator />} />
+            <Route path="bikiKor" element={<BikiKor />} />
         </Route>
     </Routes>
 };
